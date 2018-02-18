@@ -1,0 +1,1 @@
+The entire team will meet weakly on Friday at 3:40pm
