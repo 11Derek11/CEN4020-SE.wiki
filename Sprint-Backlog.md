@@ -1,28 +1,70 @@
 <h1 align = "center">Sprint Backlog</h1>
-
-| User Stories | Tasks | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 | Day 6 | Day 7 | Day 8 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | B | | | | | | | | |
-| | --- |
-
-<h1 align = "center">Sprint Backlog</h1>
 <table>
   <tr>
     <th>User Stories</th>
     <th>Tasks</th>
     <th>Day 1</th>
+    <th>Day 2</th>
+    <th>Day 3</th>
+    <th>Day 4</th>
+    <th>Day 5</th>
   </tr>
   <tr>
-    <td rowspan = "3">A</td>
-    <td>B</td>
-    <td>C</td>
+    <td rowspan = "4">As a user, I can load an app</td>
+    <td>Create Project</td>
+    <td>2</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
   </tr>
   <tr>
-    <td>D</td>
-    <td>E</td>
+    <td>Designs and Layouts</td>
+    <td>0</td>
+    <td>1</td>
+    <td>1</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Attaching xml IDs</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Testing</td>
+    <td>0.5</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0.5</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td rowspan = "3">As a user, I can transition between fragments</td>
+    <td>Instantiation of fragments</td>
+    <td>0</td>
+    <td>0</td>
+    <td>2</td>
+    <td>1</td>
+    <td>1</td>
+  </tr>
+    <td>Design and Layout</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
   </tr>
 <tr>
-    <td>F</td>
-    <td>G</td>
+    <td>Testing</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+    <td>2</td>
   </tr>
+
 </table>
