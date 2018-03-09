@@ -9,11 +9,13 @@
     <th>Day 4</th>
     <th>Day 5</th>
     <th>Day 6</th>
+    <th>Day 7</th>
   </tr>
   <tr>
     <td rowspan = "4">As a user, I can load an app</td>
     <td>Create Project</td>
     <td>2</td>
+    <td>0</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
@@ -28,12 +30,14 @@
     <td>0</td>
     <td>0</td>
     <td>0</td>
+    <td>0</td>
   </tr>
   <tr>
     <td>Attaching xml IDs</td>
     <td>0</td>
     <td>0</td>
     <td>1</td>
+    <td>0</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
@@ -44,6 +48,7 @@
     <td>0</td>
     <td>0</td>
     <td>0.5</td>
+    <td>0</td>
     <td>0</td>
     <td>0</td>
   </tr>
@@ -56,12 +61,14 @@
     <td>1</td>
     <td>1</td>
     <td>0</td>
+    <td>0</td>
   </tr>
     <td>Design and Layout</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
     <td>1</td>
+    <td>0</td>
     <td>0</td>
     <td>0</td>
   </tr>
@@ -72,6 +79,7 @@
     <td>0</td>
     <td>1</td>
     <td>2</td>
+    <td>0</td>
     <td>0</td>
   </tr>
 <tr>
@@ -83,6 +91,7 @@
     <td>1</td>
     <td>1</td>
     <td>1</td>
+    <td>0</td>
   </tr>
 <tr>
     <td>Testing</td>
@@ -92,6 +101,27 @@
     <td>0</td>
     <td>0</td>
     <td>1</td>
+    <td>0</td>
   </tr>
-
+<tr>
+    <td rowspan = "2">As a user, I can login into the app</td>
+    <td>Design and Layout</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>2</td>
+  </tr>
+<tr>
+    <td>Testing</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+  </tr>
 </table>
