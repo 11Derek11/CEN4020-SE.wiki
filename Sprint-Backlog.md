@@ -126,7 +126,7 @@
   </tr>
   <tr>
     <td rowspan="2"> The user can place their bet and play the coin flip game. </td>
-    <td>Design and Layout</td>
+    <td>Combining the smart contract with backend</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
