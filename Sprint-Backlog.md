@@ -129,11 +129,11 @@
     <td>Combining the smart contract with backend</td>
     <td>0</td>
     <td>0</td>
-    <td>0</td>
-    <td>0</td>
-    <td>0</td>
-    <td>0</td>
+    <td>6</td>
     <td>2</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
   </tr>
   <tr>
     <td>Testing</td>
@@ -144,5 +144,47 @@
     <td>0</td>
     <td>0</td>
     <td>1</td>
+  </tr>
+  <tr>
+    <td rowspan="2"> The user can create their own coin flip game with an initial deposit as the initial bank of the game </td>
+    <td>Combining the smart contract with backend</td>
+    <td>0</td>
+    <td>0</td>
+    <td></td>
+    <td>4</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Testing</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
+  </tr>
+<tr>
+    <td rowspan="2"> he user can cash out their bank if they own the contract</td>
+ <td>Combining the smart contract with backend</td>
+    <td>0</td>
+    <td>0</td>
+    <td></td>
+    <td>4</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Testing</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
   </tr>
 </table>
