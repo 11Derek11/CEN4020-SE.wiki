@@ -187,4 +187,25 @@
     <td>1</td>
     <td>0</td>
   </tr>
+<tr>
+    <td rowspan="2"> The user can gamble at any time they want</td>
+    <td>Solving swap space issues</td>
+    <td>5</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td>Testing</td>
+    <td>24</td>
+    <td>24</td>
+    <td>24</td>
+    <td>24</td>
+    <td>24</td>
+    <td>24</td>
+    <td>0</td>
+  </tr>
 </table>
