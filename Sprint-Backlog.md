@@ -124,7 +124,7 @@
     <td>0</td>
     <td>1</td>
   </tr>
-<tr>
+  <tr>
     <td rowspan="2"> The user can place their bet and play the coin flip game. </td>
     <td>Design and Layout</td>
     <td>0</td>
@@ -134,5 +134,15 @@
     <td>0</td>
     <td>0</td>
     <td>2</td>
+  </tr>
+  <tr>
+    <td>Testing</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
   </tr>
 </table>
