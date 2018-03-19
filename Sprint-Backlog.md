@@ -150,7 +150,7 @@
     <td>Combining the smart contract with backend</td>
     <td>0</td>
     <td>0</td>
-    <td></td>
+    <td>0</td>
     <td>4</td>
     <td>0</td>
     <td>0</td>
@@ -171,10 +171,10 @@
  <td>Combining the smart contract with backend</td>
     <td>0</td>
     <td>0</td>
-    <td></td>
-    <td>4</td>
     <td>0</td>
     <td>0</td>
+    <td>0</td>
+    <td>2</td>
     <td>0</td>
   </tr>
   <tr>
