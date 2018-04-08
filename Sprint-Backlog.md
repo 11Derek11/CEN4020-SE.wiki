@@ -208,14 +208,14 @@
 <tr>
     <td rowspan="2"> The user can gamble at any time they want</td>
     <td>Solving swap space issues</td>
-    <td>5</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
     <td>0</td>
-    <td>5</td>
     <td>0</td>
+    <td>2</td>
+    <td>3</td>
   </tr>
   <tr>
     <td>Testing</td>
